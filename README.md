@@ -2,7 +2,7 @@
 
 An audit-ready Excel & Power Query financial diagnostic reconciling multi-channel e-commerce operations (Amazon, Flipkart, Myntra, and Website D2C) against bank settlement payouts, identifying root causes behind Q3 margin erosion, and quantifying a Q4 recovery roadmap.
 
-01_executive_dashboard.png)
+Veloce_ODC_Project/screenshot/01_executive_dashboard.png
 
 ## Executive KPI Summary (Jul–Sep 2026 | 2,400 Clean Orders)
 
