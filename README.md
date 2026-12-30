@@ -4,7 +4,6 @@ An audit-ready Excel & Power Query financial diagnostic reconciling multi-channe
 
 ![Executive Dashboard](Veloce_ODC_Project/screenshots/01_executive_dashboard.png)
 
-
 ## Executive KPI Summary (Jul–Sep 2026 | 2,400 Clean Orders)
 
 | Metric | Value | Key Diagnostic |
